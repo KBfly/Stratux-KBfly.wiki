@@ -1,5 +1,6 @@
 **Documentation:**
-![documentation-logo](https://user-images.githubusercontent.com/47894580/163164037-b1776ed9-d659-4ca7-b13b-8eb5f20e8f70.jpg)
+
+![gustav](https://user-images.githubusercontent.com/47894580/163164320-0602722f-dd1a-4810-bc55-71cd58060493.jpg)
 
 
 ***
