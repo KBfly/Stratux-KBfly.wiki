@@ -1,3 +1,3 @@
-Welcome to the Stratux-KBfly wiki!
+Welcome to the Stratux-KBfly wiki!  .....still under construction :)
 
 
