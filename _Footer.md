@@ -2,7 +2,4 @@
 ***
 
 (german-latest):
-[2022-04-10_Doku-Stratux-Europe-ttgo-t-beam.pdf](https://github.com/KBfly/Stratux-KBfly/files/8480661/2022-04-10_Doku-Stratux-Europe-ttgo-t-beam.pdf)
-
-[2022-04-10_Doku-Stratux-Europe-ttgo-t-beam.pdf](https://github.com/KBfly/Stratux-KBfly/files/8480661/2022-04-10_Doku-Stratux-Europe-ttgo-t-beam.pdf)
-
+[2023-03-08_Doku-Stratux-Europe-ttgo-t-beam.pdf](https://github.com/user-attachments/files/20272222/2023-03-08_Doku-Stratux-Europe-ttgo-t-beam.pdf)
